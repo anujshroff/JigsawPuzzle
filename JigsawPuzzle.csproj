@@ -9,6 +9,7 @@
     <!-- Keep publish output to just the executable (no Skia/HarfBuzz debug symbols). -->
     <CopyDebugSymbolFilesFromPackages>false</CopyDebugSymbolFilesFromPackages>
     <ApplicationIcon>Assets/app.ico</ApplicationIcon>
+    <UserSecretsId>a10adaeb-f0c3-48e1-9b62-aedf1947de13</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
@@ -23,9 +24,10 @@
   </Target>
 
   <ItemGroup>
-    <PackageReference Include="Avalonia" Version="12.2.0" />
-    <PackageReference Include="Avalonia.Desktop" Version="12.2.0" />
-    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.0" />
-    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.2.0" />
+    <PackageReference Include="Avalonia" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.2.1" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="11.0.0" />
   </ItemGroup>
 </Project>
